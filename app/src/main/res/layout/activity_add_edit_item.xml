@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="➕ Add / Edit Item"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+
+            <!-- Name -->
+            <EditText
+                android:id="@+id/etName"
+                android:hint="Enter Item Name"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- Category -->
+            <EditText
+                android:id="@+id/etCategory"
+                android:hint="Category (e.g. Grains)"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- Image -->
+            <EditText
+                android:id="@+id/etImage"
+                android:hint="Image resource / URI (e.g. rice.png)"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- Quantity -->
+            <EditText
+                android:id="@+id/etQuantity"
+                android:hint="Quantity (e.g. 5)"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:inputType="number"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- Price -->
+            <EditText
+                android:id="@+id/etPrice"
+                android:hint="Price (₹)"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:inputType="numberDecimal"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- Save Button -->
+            <Button
+                android:id="@+id/btnSave"
+                android:text="💾 Save Item"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#009688"
+                android:layout_marginTop="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="14dp"
+                android:background="@drawable/bg_button" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
